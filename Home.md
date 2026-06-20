@@ -2,37 +2,38 @@
 
 # BUS Core Wiki
 
-BUS Core is a local-first, open-source shop operations tool for small makers, workshops, and owner-operators.
+BUS Core is local-first, open-source shop infrastructure for small makers, workshops, and owner-operators. It tracks inventory, recipes, manufacturing, sales-related stock movement, and cost visibility without requiring a hosted account, forced cloud service, or telemetry.
 
-This wiki is for user help, setup guides, beta testing, and common workflows. It is not the engineering source of truth. Canonical engineering truth remains in the main repository documentation, including `/docs`, `SOT.md`, and the existing governance files.
+BUS Core v1.3.2 is the community polish release. Core is now feature-frozen and stability-focused: it remains maintained, while future Core work concentrates on bug fixes, data safety, backup and restore, security and trust, release hygiene, tester blockers, documentation, and small UX clarity. Major new workflow discovery belongs to BUS Pro, not Core.
 
-## How This Wiki Publishes
+## Start Here
 
-*   Edit `/wiki/*.md` in the main repository.
-*   On push to `main`, GitHub Actions publishes the `/wiki` folder to the GitHub Wiki.
-*   The GitHub Wiki must be initialized manually once by creating a Home page in the GitHub UI before automatic publishing will work reliably.
+1.  [Getting Started](Getting-Started) - choose an install, understand demo versus real-shop data, and prepare a backup.
+2.  [First Shop Workflow](First-Shop-Workflow) - complete one material-to-product workflow before entering a large catalog.
+3.  [Inventory Guide](Inventory-Guide) - understand items, units, batches, FIFO, vendors, and stock movement.
+4.  [Backup and Restore](Backups-and-Data-Persistence) - protect the local data you are responsible for.
+5.  [Trust, Security, and Local-First](Trust-Security-and-Local-First) - understand what stays local and where the deployment boundary is.
 
-## Main Pages
+## Guides
 
-*   [Getting Started](Getting-Started)
 *   [Windows Install](Windows-Install)
 *   [Docker Install](Docker-Install)
 *   [Synology NAS Docker Setup (Beta)](Synology-NAS-Docker-Setup-Beta)
-*   [Backups and Data Persistence](Backups-and-Data-Persistence)
+*   [Recipes Guide](Recipes-Guide)
+*   [Manufacturing Guide](Manufacturing-Guide)
+*   [Finance Guide](Finance-Guide)
+*   [Updates and Releases](Updates-and-Releases)
+*   [Troubleshooting and FAQ](FAQ)
+*   [What BUS Core Does Not Include](Product-Boundaries)
+
+## Help and Testing
+
 *   [Beta Testing Guide](Beta-Testing-Guide)
 *   [Bug Reports](Bug-Reports)
 *   [Feature Requests](Feature-Requests)
-*   [FAQ](FAQ)
 
-## What This Wiki Is For
+This wiki is the operator guide. Engineering authority remains in the repository documents, including `SOT.md`, `API_CONTRACT.md`, and `/docs`.
 
-*   Getting BUS Core running locally on supported or community-tested setups.
-*   Helping beta testers understand what feedback is useful.
-*   Giving operators a simple place to start before they need deeper engineering docs.
-*   Collecting common setup questions, bug-report details, and feature-request context.
+## How This Wiki Publishes
 
-## What This Wiki Is Not
-
-*   It is not the release, schema, API, or governance authority.
-*   It should not overstate support status or deployment guarantees.
-*   It should not replace the repository's canonical engineering documents.
+Edit `/wiki/*.md` in the main repository. On pushes to `main`, GitHub Actions publishes this folder to the GitHub Wiki. The GitHub Wiki must be initialized once with a Home page in the GitHub UI before automated publishing can work reliably.
