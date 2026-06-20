@@ -4,8 +4,6 @@
 
 If something is broken, confusing, or clearly not behaving the way you expected, this template is enough to get started.
 
-[Discord](https://discord.gg/WbsWP54uCv)
-
 ## Bug Report Template
 
 *   BUS Core version:

@@ -1,7 +1,5 @@
 > Status: Community-Tested Beta Guide
 
-`_credit to @Vaemas in discord for the workflow_`
-
 # Synology NAS Docker Setup (Beta)
 
 > This is a community-tested beta guide. It has been tested on one Synology environment and should be verified by additional users before being treated as final official documentation.
