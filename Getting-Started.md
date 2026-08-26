@@ -4,9 +4,9 @@ BUS Core Self-Managed is manufacturing operations software you can download and 
 
 ## 1. Choose an Install
 
-*   [Windows Install](Windows-Install) for the packaged local Windows app.
-*   [Docker Install](Docker-Install) for a container on the same machine.
-*   [Synology NAS Docker Setup (Beta)](Synology-NAS-Docker-Setup-Beta) only if you are testing that community deployment.
+- [Windows Install](Windows-Install) for the packaged local Windows app.
+- [Docker Install](Docker-Install) for a container on the same machine.
+- [Synology NAS Docker Setup (Beta)](Synology-NAS-Docker-Setup-Beta) only if you are testing that community deployment.
 
 Keep the default service on the machine's loopback interface. BUS Core's default setup is not a supported public-server or general multi-user network deployment.
 
@@ -14,8 +14,8 @@ Keep the default service on the machine's loopback interface. BUS Core's default
 
 On first launch:
 
-*   **Demo mode** uses a separate sample database. Use it to explore without mixing sample records into real-shop data.
-*   **Start Fresh** switches to the production database and initializes a fresh real-shop workspace.
+- **Demo mode** uses a separate sample database. Use it to explore without mixing sample records into real-shop data.
+- **Start Fresh** switches to the production database and initializes a fresh real-shop workspace.
 
 Start Fresh is a reset-like operation. If real-shop data already exists, first open **Settings > Administration > Backup Export**, enter a backup password, export, and confirm the export appears in the list.
 

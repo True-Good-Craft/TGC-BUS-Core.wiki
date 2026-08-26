@@ -22,7 +22,7 @@ BUS Core v1.4.1 uses the deployed, production-verified Lighthouse 1.27.0 and mig
 
 ## Before Updating
 
-1.  Read the release notes.
-2.  Create an encrypted backup export and confirm it appears in the list.
-3.  Keep the backup password available.
-4.  After updating, confirm the version and run a small read/write check appropriate for your shop.
+1. Read the release notes.
+2. Create an encrypted backup export and confirm it appears in the list.
+3. Keep the backup password available.
+4. After updating, confirm the version and run a small read/write check appropriate for your shop.

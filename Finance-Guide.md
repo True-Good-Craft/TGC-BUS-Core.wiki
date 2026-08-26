@@ -4,11 +4,11 @@ Finance gives an operational view of the business events recorded in BUS Core. I
 
 ## What It Shows
 
-*   Gross Sales, Returns, and Net Sales
-*   COGS and Gross Profit
-*   Expenses and Net Profit
-*   Manufacturing run and produced-item context
-*   A transaction feed including supported sales, refunds, expenses, manufacturing runs, and inferred purchases
+- Gross Sales, Returns, and Net Sales
+- COGS and Gross Profit
+- Expenses and Net Profit
+- Manufacturing run and produced-item context
+- A transaction feed including supported sales, refunds, expenses, manufacturing runs, and inferred purchases
 
 COGS means the inventory cost assigned to sold goods. Gross Profit is sales after returns and COGS. Net Profit also accounts for expenses recorded in BUS Core. Results are only as complete as the events and costs you record.
 

@@ -2,16 +2,16 @@
 
 BUS Core intentionally provides a focused local shop operations base. It does not currently include:
 
-*   Full POS or payment processing
-*   Full accounting, bank reconciliation, payroll, or tax filing
-*   QuickBooks or Wave synchronization
-*   Automatic reorder or purchase-order automation
-*   Full job, labor, or machine scheduling
-*   Mandatory cloud accounts or hosted synchronization for BUS Core Self-Managed
-*   Undisclosed or unrestricted telemetry
-*   Payment links
-*   Customer portals
-*   Recurring billing
+- Full POS or payment processing
+- Full accounting, bank reconciliation, payroll, or tax filing
+- QuickBooks or Wave synchronization
+- Automatic reorder or purchase-order automation
+- Full job, labor, or machine scheduling
+- Mandatory cloud accounts or hosted synchronization for BUS Core Self-Managed
+- Undisclosed or unrestricted telemetry
+- Payment links
+- Customer portals
+- Recurring billing
 
 Local invoices and job-related surfaces that exist in Core do not imply these broader services. Invoice lines are billing records and do not automatically mutate inventory; payment links, portals, sending, sync, reminders, and recurring billing remain outside Core.
 

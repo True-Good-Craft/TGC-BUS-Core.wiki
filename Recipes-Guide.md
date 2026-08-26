@@ -2,9 +2,9 @@
 
 ## Product, Recipe, and Output Product
 
-*   **Product:** the inventory item you make or sell.
-*   **Recipe:** the definition of inputs consumed to make an output.
-*   **Output Product:** the existing product item that receives stock after a successful manufacturing run.
+- **Product:** the inventory item you make or sell.
+- **Recipe:** the definition of inputs consumed to make an output.
+- **Output Product:** the existing product item that receives stock after a successful manufacturing run.
 
 Create the product first. A recipe cannot point to an output item that does not exist.
 
@@ -24,10 +24,10 @@ Name products as things found on a shelf or invoice. Name recipes as build defin
 
 ## Common Confusion
 
-*   A recipe is not stock and cannot be sold.
-*   An output product is not an extra recipe ingredient.
-*   Product sale price is revenue guidance, not manufacturing cost.
-*   A recipe definition does not reserve materials or schedule work.
-*   Saving a recipe does not move inventory; running manufacturing does.
+- A recipe is not stock and cannot be sold.
+- An output product is not an extra recipe ingredient.
+- Product sale price is revenue guidance, not manufacturing cost.
+- A recipe definition does not reserve materials or schedule work.
+- Saving a recipe does not move inventory; running manufacturing does.
 
 Next: [Manufacturing Guide](Manufacturing-Guide).

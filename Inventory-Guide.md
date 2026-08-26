@@ -36,11 +36,11 @@ Vendors/contacts identify who supplies an item. Assigning one makes the catalog 
 
 ## Common Mistakes
 
-*   Creating a recipe before creating its output product.
-*   Treating the product's sale price as its inventory cost.
-*   Omitting material unit cost, then expecting meaningful COGS.
-*   Mixing count, mass, or volume units for the same item.
-*   Using an adjustment when a stock-in, stock-out, or manufacturing run is the real event.
-*   Entering the full catalog before testing one end-to-end workflow.
+- Creating a recipe before creating its output product.
+- Treating the product's sale price as its inventory cost.
+- Omitting material unit cost, then expecting meaningful COGS.
+- Mixing count, mass, or volume units for the same item.
+- Using an adjustment when a stock-in, stock-out, or manufacturing run is the real event.
+- Entering the full catalog before testing one end-to-end workflow.
 
 Next: [Recipes Guide](Recipes-Guide).
